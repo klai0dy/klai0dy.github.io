@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丫丫在线观看_高清影视在线观看平台_丫丫在线观看免费追剧</title>
+<meta name="description" content="丫丫在线观看是专注高清影视在线观看的平台，提供电影、剧集、综艺、动漫免费追剧服务，支持多端同步与智能推荐，畅享流畅观影体验。">
+<meta name="keywords" content="丫丫在线观看,高清影视在线观看,免费追剧,在线电影,剧集综艺">
+<meta name="theme-color" content="#1f3a8a">
+<link rel="canonical" href="https://www.yaya-online.example/">
+<style>
+:root{
+  --brand:#1f3a8a;
+  --brand-2:#2f6fed;
+  --brand-soft:#e8eefc;
+  --accent:#f59e0b;
+  --ink:#16203a;
+  --ink-2:#46557a;
+  --line:#dbe3f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px;border-radius:10px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 6px 14px rgba(47,111,237,.35)}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{
+  display:inline-block;padding:8px 12px;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.tools{display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:190px;padding:9px 34px 9px 12px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.9rem;color:var(--ink);transition:width .25s,border-color .2s;
+}
+.search input:focus{outline:none;border-color:var(--brand-2);width:220px;box-shadow:0 0 0 3px rgba(47,111,237,.15)}
+.search button{
+  position:absolute;right:4px;border:0;background:transparent;cursor:pointer;
+  color:var(--brand-2);font-size:.95rem;padding:4px 7px;border-radius:8px;
+}
+.search button:hover{background:var(--brand-soft)}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;color:var(--brand);font-weight:600}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(245,158,11,.35),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(47,111,237,.55),transparent 60%),
+    linear-gradient(135deg,#101a36,#1f3a8a 60%,#2f6fed);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:64px 0 72px}
+.hero h1{color:#fff}
+.hero .lead{color:#dbe6ff;font-size:1.05rem;max-width:34em}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:4px 14px;font-size:.82rem;margin-bottom:16px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1c00;box-shadow:0 10px 24px rgba(245,158,11,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(245,158,11,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:20px;
+  padding:18px;backdrop-filter:blur(6px);box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:#dbe6ff;margin-top:12px}
+.hero-stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#c7d5f7}
+/* chips */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:7px 15px;border-radius:999px;
+  cursor:pointer;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,58,138,.25)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* sections */
+section{padding:62px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.86rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d4f2}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:10px;left:10px;background:rgba(16,26,54,.78);color:#fff;
+  font-size:.75rem;padding:3px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:6px}
+.card-body .desc{color:var(--ink-2);font-size:.9rem;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;cursor:pointer;
+  font-size:.84rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#a86a00}
+.like-btn.liked{background:#fff4e0;border-color:var(--accent);color:#a86a00;font-weight:700}
+.like-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.tag{font-size:.76rem;color:var(--brand);background:var(--brand-soft);padding:3px 10px;border-radius:999px}
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;transition:transform .22s,box-shadow .22s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand);font-size:1.25rem;margin-bottom:14px}
+.feature p{color:var(--ink-2);font-size:.92rem;margin:0}
+/* article */
+.article{display:grid;grid-template-columns:2fr 1fr;gap:34px;align-items:start}
+.prose p{color:var(--ink-2)}
+.prose h3{margin-top:1.4em}
+.quote{
+  border-left:4px solid var(--brand-2);background:var(--brand-soft);border-radius:0 12px 12px 0;
+  padding:14px 20px;color:var(--brand);font-weight:600;margin:18px 0;
+}
+.side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:sticky;top:86px}
+.side h3{margin-top:0}
+.side ul{list-style:none;margin:0;padding:0}
+.side li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+.side li:last-child{border-bottom:0}
+.side a:hover{color:var(--brand)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:16px 20px;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a div{padding:0 20px 16px}
+/* footer */
+footer.site{background:#101a36;color:#c7d5f7;padding:52px 0 24px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 12px}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:9px;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:#8fa2cf}
+/* toast & backtop */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#101a36;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,58,138,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:200;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{transform:translateY(-3px)}
+.hidden-by-filter{display:none !important}
+.no-result{color:var(--ink-2);font-size:.95rem;padding:14px 0}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:46px 0 54px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .article{grid-template-columns:1fr}
+  .side{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 14px 24px rgba(22,32,58,.08);
+  }
+  nav.open{max-height:360px}
+  nav ul{flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px}
+  nav a{padding:11px 12px;border-radius:10px}
+  .bar{position:relative;flex-wrap:wrap}
+  .tools{order:3;width:100%;justify-content:space-between}
+  .search{flex:1;margin-right:10px}
+  .search input{width:100%}
+  .search input:focus{width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .hero-stats{gap:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="丫丫在线观看 首页">
+      <span class="dot" aria-hidden="true">丫</span>
+      <span>丫丫在线观看</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">片库推荐</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <div class="search">
+        <label for="searchInput" class="skip">搜索影片</label>
+        <input id="searchInput" type="search" placeholder="搜索影片 / 剧集 / 类型" autocomplete="off">
+        <button id="searchBtn" type="button" aria-label="搜索">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">高清影视 · 多端同步 · 智能推荐</span>
+        <h1>丫丫在线观看：打开就能看的影视平台</h1>
+        <p class="lead">丫丫在线观看聚焦高清影视在线观看体验，覆盖院线电影、热门剧集、人气综艺与精品动漫。无需复杂配置，打开网页即可免费追剧，片源分类清晰，画质稳定流畅，陪你度过每一个休闲夜晚。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#library">立即进入片库</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,000+</b><span>影视内容储备</span></div>
+          <div><b>4K / 1080P</b><span>高清画质选择</span></div>
+          <div><b>24h</b><span>内容持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/yayahero/800/500" width="800" height="500" alt="丫丫在线观看首页高清影视推荐区展示画面" loading="eager">
+        <div class="meta"><span>今日推荐 · 高清电影专区</span><span>评分 9.2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Library</div>
+        <h2>丫丫在线观看片库精选</h2>
+        <p>按照电影、剧集、综艺、动漫四大类型划分内容，你可以用上方搜索框或下方标签快速筛选。每一部作品都标注清晰，方便在线观看时按兴趣挑选。</p>
+      </div>
+      <div class="chips" id="filterChips" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="movie" type="button">电影</button>
+        <button class="chip" data-filter="series" type="button">剧集</button>
+        <button class="chip" data-filter="variety" type="button">综艺</button>
+        <button class="chip" data-filter="anime" type="button">动漫</button>
+      </div>
+      <div class="grid-3" id="cardGrid" style="margin-top:26px">
+        <article class="card" data-type="movie" data-title="星河漫游 科幻电影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayamovie1/640/360" width="640" height="360" alt="丫丫在线观看科幻电影星河漫游海报" loading="lazy">
+            <span class="badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>星河漫游</h3>
+            <p class="desc">一场横跨星系的远行，把科幻想象与细腻情感串联起来，适合在安静的夜晚一口气看完。</p>
+            <div class="card-foot">
+              <span class="tag">科幻</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="series" data-title="长街灯火 都市剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayaser1/640/360" width="640" height="360" alt="丫丫在线观看都市剧集长街灯火剧照" loading="lazy">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p class="desc">以一条老街为背景，讲述几户人家的日常起伏，节奏舒缓，适合下班后慢慢追看。</p>
+            <div class="card-foot">
+              <span class="tag">都市</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">236</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="variety" data-title="周末小厨房 生活综艺">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayavar1/640/360" width="640" height="360" alt="丫丫在线观看生活综艺周末小厨房录制现场" loading="lazy">
+            <span class="badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末小厨房</h3>
+            <p class="desc">轻量级生活综艺，一期一道家常菜，边看边学，是周末放松的轻松选择。</p>
+            <div class="card-foot">
+              <span class="tag">生活</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">91</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="anime" data-title="风之信使 动画">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayaanime1/640/360" width="640" height="360" alt="丫丫在线观看动画风之信使角色画面" loading="lazy">
+            <span class="badge">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>风之信使</h3>
+            <p class="desc">画面清爽的治愈系动画，用一段少年旅程讲述成长与告别，适合全年龄观看。</p>
+            <div class="card-foot">
+              <span class="tag">治愈</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">174</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="movie" data-title="旧唱片店 文艺电影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayamovie2/640/360" width="640" height="360" alt="丫丫在线观看文艺电影旧唱片店场景" loading="lazy">
+            <span class="badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>旧唱片店</h3>
+            <p class="desc">关于音乐与记忆的小成本佳作，镜头克制，配乐耐听，细细看会有不少回味。</p>
+            <div class="card-foot">
+              <span class="tag">文艺</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">83</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="series" data-title="晨雾码头 悬疑剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayaser2/640/360" width="640" height="360" alt="丫丫在线观看悬疑剧集晨雾码头外景" loading="lazy">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>晨雾码头</h3>
+            <p class="desc">节奏紧凑的悬疑剧集，从一桩旧案展开，人物关系层层递进，适合喜欢推理的观众。</p>
+            <div class="card-foot">
+              <span class="tag">悬疑</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">205</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="no-result hidden-by-filter" style="display:none">没有找到匹配的影片，试试其他关键词或切换类型标签。</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Why YaYa</div>
+        <h2>选择丫丫在线观看的四个理由</h2>
+        <p>在线观影的体验，往往取决于清晰度、流畅度与内容组织方式。丫丫在线观看围绕这三点不断优化，让打开网页后的每一步都更顺手。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>高清画质播放</h3>
+          <p>支持多种清晰度切换，网络条件好时可选择更高码率，画面细节保留更完整，观看电影与剧集都更舒适。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>分类检索清晰</h3>
+          <p>按类型、题材与热度多重归类，配合搜索框即时筛选，快速找到想看的作品，减少反复翻页的麻烦。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>多端随时衔接</h3>
+          <p>手机、平板与电脑浏览器均适配，观看记录可衔接，通勤路上与家中大屏之间自由切换。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>更新节奏稳定</h3>
+          <p>热门剧集与综艺保持稳定更新，专题页集中整理，追更时有清晰的时间预期。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="article">
+        <div class="prose">
+          <div class="sec-head" style="margin-bottom:18px">
+            <div class="kicker">Guide</div>
+            <h2>丫丫在线观看使用指南：从搜索到播放</h2>
+          </div>
+          <p>第一次接触丫丫在线观看的用户，常常会问同一个问题：怎样最快找到想看的影片？其实操作路径很简单，首页顶部的搜索框支持按片名与类型关键词过滤，输入后回车或点击搜索即可看到结果。若只是想闲逛，片库区的标签筛选也足够直观，点一下「剧集」或「动漫」，页面会立即收拢为对应分类。</p>
+          <h3>一、用搜索框快速定位</h3>
+          <p>搜索框支持模糊匹配，输入片名中的任意片段都能命中相关作品。如果暂时没有结果，页面会给出明确提示，避免反复尝试。对于习惯用手机观看的用户，搜索框会自动铺满宽度，输入体验更友好。</p>
+          <h3>二、借助类型标签筛选</h3>
+          <p>片库区域提供全部、电影、剧集、综艺、动漫五个标签。点击标签后，不匹配的卡片会自然隐藏，选中的标签也会高亮显示，状态一目了然。这个交互尤其适合懒得分页的观众。</p>
+          <h3>三、收藏与点赞的用法</h3>
+          <p>每张影片卡片右下角都有点赞按钮，点击后数字会即时增加，再次点击可以取消，方便记录你看过的作品。喜欢的内容建议先记下来，等周末有空再集中观看。</p>
+          <div class="quote">观影小建议：先确定今天想看的类型，再用标签筛选，比漫无目的地滑动更节省时间。</div>
+          <h3>四、画质与网络建议</h3>
+          <p>若播放出现卡顿，可优先检查网络状态，或适当降低清晰度。使用移动网络时建议留意流量消耗；在稳定 Wi-Fi 环境下，则可以选择更高画质来获得更完整的画面与声音表现。</p>
+          <h3>五、内容更新的查看方式</h3>
+          <p>影视资讯区会汇总近期值得关注的上新与专题内容，不定期回来看看，总能发现新的片源。丫丫在线观看希望把「找片」这件事变得简单，把更多时间留给观看本身。</p>
+        </div>
+        <aside class="side" aria-label="热门观看建议">
+          <h3>本周热门观看</h3>
+          <ul>
+            <li><a href="#library">《星河漫游》科幻电影 · 评分 9.2</a></li>
+            <li><a href="#library">《长街灯火》都市剧集 · 更新至 18 集</a></li>
+            <li><a href="#library">《晨雾码头》悬疑剧集 · 新季上线</a></li>
+            <li><a href="#library">《风之信使》治愈动画 · 全 24 话</a></li>
+            <li><a href="#library">《周末小厨房》生活综艺 · 每周六更新</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">News</div>
+        <h2>影视资讯与观影观察</h2>
+        <p>整理与丫丫在线观看相关的内容动态，包括平台上新节奏、类型趋势与观看习惯的小观察，帮助你更好地安排追剧计划。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayanews1/720/400" width="720" height="400" alt="丫丫在线观看影视资讯专题页面配图" loading="lazy">
+            <span class="badge">资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季片单：适合慢慢看的六部作品</h3>
+            <p class="desc">天气转凉后，观看节奏也会变慢。这一期整理了几部适合安静观看的影片与剧集，涵盖文艺电影、治愈动画与生活综艺，搭配一杯热饮正好。</p>
+            <div class="card-foot"><span class="tag">片单</span><span style="color:var(--ink-2);font-size:.82rem">12 月 1 日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayanews2/720/400" width="720" height="400" alt="丫丫在线观看追剧时间安排与更新观察配图" loading="lazy">
+            <span class="badge">观察</span>
+          </div>
+          <div class="card-body">
+            <h3>追更节奏变化：观众更在意更新时间</h3>
+            <p class="desc">近期不少观众在挑选剧集时，会优先查看更新时间是否稳定。平台在专题页中标注更新周期，方便观众判断是否适合开启追更。</p>
+            <div class="card-foot"><span class="tag">观察</span><span style="color:var(--ink-2);font-size:.82rem">11 月 26 日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayanews3/720/400" width="720" height="400" alt="丫丫在线观看高清画质设置说明配图" loading="lazy">
+            <span class="badge">指南</span>
+          </div>
+          <div class="card-body">
+            <h3>读懂清晰度选项：如何选到合适画质</h3>
+            <p class="desc">清晰度并非越高越好，与屏幕尺寸和网络环境匹配更重要。本文用简单的方式说明不同清晰度的适用场景。</p>
+            <div class="card-foot"><span class="tag">技巧</span><span style="color:var(--ink-2);font-size:.82rem">11 月 20 日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yayanews4/720/400" width="720" height="400" alt="丫丫在线观看多端观看体验对比配图" loading="lazy">
+            <span class="badge">体验</span>
+          </div>
+          <div class="card-body">
+            <h3>手机与电脑观看体验差异对比</h3>
+            <p class="desc">同一部剧，在不同设备上观看的感受并不相同。我们从画面比例、操作习惯与观看时长三个角度做了简单对比。</p>
+            <div class="card-foot"><span class="tag">对比</span><span style="color:var(--ink-2);font-size:.82rem">11 月 12 日</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问题解答</h2>
+        <p>关于丫丫在线观看的使用方式、内容更新与观看体验，这里整理了几个高频问题。点击问题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">丫丫在线观看需要注册吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div>浏览片库与观看内容无需注册即可体验。若希望保存观看偏好，可以根据页面提示进行简单操作。平台尽量降低使用门槛，让打开网页就能看成为常态。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索不到某部影片？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div>可能是关键词输入过长或片名存在差异。建议只输入片名中的两三个字再试，也可以切换类型标签浏览。若仍无结果，页面会提示暂无匹配内容。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看时画面卡顿怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div>可以先检查网络是否稳定，再尝试切换清晰度。若使用移动网络，建议在信号较好的位置观看；在 Wi-Fi 环境下，可关闭其他占用带宽的应用。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集更新时间是否固定？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div>平台会尽量保持稳定更新，并在专题页标注更新周期。具体更新时间仍以页面展示为准，建议收藏感兴趣的剧集，便于回头查看。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机上观看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div>可以。丫丫在线观看采用响应式布局，手机浏览器打开后会自动适配屏幕宽度，导航会折叠为菜单按钮，搜索框也会铺满整行，横屏观看体验更佳。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>丫丫在线观看</h4>
+        <p style="font-size:.9rem;color:#a9bbe4">专注高清影视在线观看的轻量平台，覆盖电影、剧集、综艺与动漫。打开网页即可开始观看，内容分类清晰，追剧更省心。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">片库推荐</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#library">在线电影</a></li>
+          <li><a href="#library">热门剧集</a></li>
+          <li><a href="#library">人气综艺</a></li>
+          <li><a href="#library">精品动漫</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">画质说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 丫丫在线观看 · 高清影视在线观看平台</span>
+      <span>本页内容用于展示平台功能与观影建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"丫丫在线观看",
+  "url":"https://www.yaya-online.example/",
+  "description":"丫丫在线观看是专注高清影视在线观看的平台，提供电影、剧集、综艺、动漫免费追剧服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yaya-online.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"丫丫在线观看",
+  "slogan":"打开就能看的影视平台",
+  "description":"覆盖电影、剧集、综艺与动漫的高清影视在线观看平台。"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeMatch = currentFilter === 'all' || card.getAttribute('data-type') === currentFilter;
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var keywordMatch = currentKeyword === '' || title.indexOf(currentKeyword) !== -1;
+      if(typeMatch && keywordMatch){
+        card.classList.remove('hidden-by-filter');
+        visible++;
+      } else {
+        card.classList.add('hidden-by-filter');
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKeyword !== ''){
+      showToast('已按「' + searchInput.value.trim() + '」筛选');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentKeyword = ''; applyFilter(); }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ showToast('已加入喜欢列表'); }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+        q.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
